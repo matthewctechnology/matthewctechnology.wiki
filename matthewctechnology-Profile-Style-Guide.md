@@ -5,8 +5,8 @@
 ### Header 3
 Paragraph  
 Another Paragraph  
-[matthewctechnology wiki](../../wiki)  
-<https://github.com/matthewctechnology/wiki>  
+[matthewctechnology wiki](../../matthewctechnology/wiki)  
+<https://github.com/matthewctechnology/matthewctechnology/wiki>  
 ![Image](../raw/main/images/banner.jpg)  
 Escape \*\_\` Characters  
 **Bold**  
