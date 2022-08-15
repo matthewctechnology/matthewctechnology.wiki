@@ -2,4 +2,4 @@
 
 # Welcome to the matthewctechnology wiki!
 
-Continuously solving complex problems with curiosity, code, and commitment
+Designs, develops, and deploys with curiosity, code, and commitment
