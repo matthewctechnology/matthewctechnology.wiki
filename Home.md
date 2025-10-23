@@ -1,5 +1,21 @@
-![matthewctechnology](https://github.com/matthewctechnology/matthewctechnology/blob/main/images/banner.jpg)
+# matthewctechnology GitHub Profile
 
-# Welcome to the matthewctechnology wiki!
+```
+🧑‍💻 Web Development, AI Engineering, Product Delivery
+🥞 Full-stack
+♻️ Full-cycle
 
-Designs, develops, and deploys with curiosity, code, and commitment
+🌐 TypeScript, NextJS, TailwindCSS, NodeJS, MongoDB
+💻 Python, Celery, Pandas, Pydantic, PostgreSQL
+🤖 Prompts, Model Inference, Vector Databases
+🚀 Copilot, Codespaces, Models, Actions
+
+🧠 Creative and analytical thinker
+🖇️ Orgainized with attention to detail
+🧐 Focused on value, quality, and cycle time
+```
+
+
+
+
+
