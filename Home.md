@@ -7,8 +7,8 @@
 
 🌐 TypeScript, NextJS, TailwindCSS, NodeJS, MongoDB
 💻 Python, Celery, Pandas, Pydantic, PostgreSQL
-🤖 Prompts, Model Inference, Vector Databases
-🚀 Copilot, Codespaces, Models, Actions
+🤖 Prompt context, Model Inference, Retrieval Augmentation
+🚀 Copilot, Codespaces, Models, Actions, Docker
 
 🧠 Creative and analytical thinker
 🖇️ Orgainized with attention to detail
