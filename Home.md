@@ -8,8 +8,8 @@
 🏔 Full-Scale
 
 🧠 Creative, Analytical, Witty
-🖇️ Orgainized, Detailed, Focused
-🧐 Valuable, Rigorous, Timely
+🧐 Focused, Detailed, Timely
+💡 Concious, Consistent, High-Quality
 
 🌐 TypeScript, NextJS, TailwindCSS, NodeJS, MongoDB, Vercel
 💻 Python, Flask, Pandas, Pydantic, SQLAlchemy, PostgreSQL
